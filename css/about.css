@@ -42,18 +42,20 @@
   text-wrap: pretty;
 }
 
+/* Enlaces dentro del texto: color.text.link.default, siempre subrayados y sin icono (DESIGN.md 1.2) */
 .ab-p a {
-  color: inherit;
+  color: var(--color--brand--indigo);
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: var(--cs-line);
+  text-decoration-color: currentColor;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.2em;
-  transition: text-decoration-color 0.3s var(--cs-ease);
+  transition: color 0.1s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.ab-p a:hover {
-  text-decoration-color: var(--color--brand--indigo);
+/* color.text.link.active (indigo.800) */
+.ab-p a:active {
+  color: #433a9e;
 }
 
 /* --- 1. Cover ---------------------------------------------------------------- */
@@ -518,20 +520,25 @@
   line-height: 31px;
 }
 
+/* Enlace de acción: label.medium (Archivo 14/20, 500) y color.text.link.default,
+   subrayado y sin icono (DESIGN.md 1.2) */
 .ab-link {
   margin-top: 8px;
-  font-size: 15px;
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
   font-weight: 500;
-  color: var(--text--text-light);
+  color: var(--color--brand--indigo);
   text-decoration: underline;
-  text-decoration-color: var(--cs-line);
+  text-decoration-color: currentColor;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.3em;
-  transition: text-decoration-color 0.3s var(--cs-ease);
+  transition: color 0.1s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.ab-link:hover {
-  text-decoration-color: var(--color--brand--indigo);
+/* color.text.link.active (indigo.800) */
+.ab-link:active {
+  color: #433a9e;
 }
 
 /* --- 4. Mantras: four cards, two by two, sharing their edges -------------------- */
