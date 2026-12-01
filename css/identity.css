@@ -236,3 +236,9 @@ b, strong { font-weight: var(--font-weight-semibold); }
 .nav-container:not(.outro) .tile-menu-tile.nav-button:not(.nav-button-gridline):active {
   --accent--tab: var(--color-background-action-primary-active);
 }
+
+/* DS: ningún párrafo termina con una palabra sola en su última línea. text-wrap: pretty donde el
+   navegador lo admite; js/no-orphans.js lo garantiza en todos. Los títulos usan balance. */
+p, li, dd, figcaption, blockquote, .p {
+  text-wrap: pretty;
+}

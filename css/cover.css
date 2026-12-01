@@ -19,7 +19,8 @@
   position: absolute;
   inset: 0;
   z-index: 1;
-  padding: 20px;
+  /* The padding of the card caption, so the hover text starts on the same line */
+  padding: var(--cs-pad, var(--space-300));
   background-color: var(--surface--overlay-subtle);
   transform: translateY(100%);
   transition: transform var(--cover-lid-duration) var(--cover-lid-ease);

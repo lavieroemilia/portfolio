@@ -23,7 +23,7 @@
   --cs-title-axes: normal;
   --cs-body-font: "Archivo", Arial, sans-serif;
   /* Capitals start 0.25em below the top of a 1.2 line box (Figtree, measured) */
-  --cs-trim: 0.25;
+  --cs-trim: 0.2386; /* Figtree Semi Bold: capitals 0.2386em below the top of a 1.2 line box */
   /* One line for the whole page: the Work grid line (#5f9dff at 40% on white), made solid so
      it reads the same over white and over colour images, and never darkens where lines meet */
   --cs-line: var(--color-border-grid); /* DS: color.border.grid */

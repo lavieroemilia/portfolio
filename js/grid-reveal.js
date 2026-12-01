@@ -26,13 +26,13 @@
 
             // The Work title fills three columns (css/work.css): the grid starts after the 60px rail and
             // a 60px margin, ends 120px before the edge, 12 columns with 24px gutters; "Work" is
-            // 2.282em wide and runs over three columns and three gutters. Its capitals sit on
-            // --work-top (clamp(40px, 8vh, 80px)), 0.25em below the top of its line box.
+            // 2.339em wide and runs over three columns and three gutters. Its capitals sit on
+            // --work-top (clamp(40px, 8vh, 80px)), 0.2386em below the top of its line box.
             const grid = Math.min(document.documentElement.clientWidth - 240, 1920);
-            const size = (3 * (grid - 11 * 24) / 12 + 3 * 24) / 2.282;
+            const size = (3 * (grid - 11 * 24) / 12 + 3 * 24) / 2.339;
             const top = Math.min(Math.max(40, 0.08 * window.innerHeight), 80);
             const tileSize = parseFloat(getComputedStyle(workTile.querySelector(".tile-title")).fontSize) || 36;
-            navContainer.style.setProperty("--grid-reveal-title-y", top - 0.25 * size + "px");
+            navContainer.style.setProperty("--grid-reveal-title-y", top - 0.2386 * size + "px");
             navContainer.style.setProperty("--grid-reveal-title-scale", String(size / tileSize));
             navContainer.classList.add("grid-reveal-leave");
             try { sessionStorage.setItem(FLAG, String(Date.now())); } catch (e) {}

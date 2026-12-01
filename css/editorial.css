@@ -12,9 +12,10 @@
    Applied to Work only in this iteration. */
 :root {
   --section-title-size: 60px;
-  /* Figtree Semi Bold, 1.2 line box: capitals start at 0.25em, baseline at 0.95em */
-  --section-title-trim: 0.25;
-  --section-title-baseline: 0.95;
+  /* Figtree Semi Bold, 1.2 line box: capitals start at 0.2386em, baseline at 0.9397em
+     (measured in the browser, 2026-12-01; 0.25 and 0.95 left the capitals 1.5px above the line) */
+  --section-title-trim: 0.2386;
+  --section-title-baseline: 0.9397;
   /* Space between the baseline and the line under the title: none, the line touches the baseline
      (it was 24px) */
   --section-title-pad: 0px;
