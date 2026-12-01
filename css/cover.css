@@ -28,11 +28,11 @@
 .work-hover .p {
   max-width: 350px;
   margin: 0;
-  font-size: 14px;
-  line-height: 22px;
+  font-size: 16px; /* DS: body.medium (decisión de Ema: 14 px era demasiado pequeño) */
+  line-height: 24px;
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.2s ease, transform var(--cover-lid-duration) var(--cover-lid-ease);
+  transition: opacity var(--motion-duration-medium) var(--motion-easing-standard), transform var(--cover-lid-duration) var(--cover-lid-ease);
 }
 
 /* Hover and keyboard focus, desktop only: any link that holds a cover with a lid */
@@ -70,7 +70,7 @@ a.cover-leaving:hover .work-hover .p,
 a.cover-leaving:focus-visible .work-hover .p {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.2s ease, transform var(--cover-lid-duration) var(--cover-lid-ease);
+  transition: opacity var(--motion-duration-medium) var(--motion-easing-standard), transform var(--cover-lid-duration) var(--cover-lid-ease);
 }
 
 /* No lid on touch screens and below 992px */

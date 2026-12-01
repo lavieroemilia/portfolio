@@ -126,8 +126,8 @@
   font-family: var(--cs-title-font);
   font-weight: var(--font-weight--title);
   font-variation-settings: var(--cs-title-axes);
-  font-size: 24px;
-  line-height: 1.25;
+  font-size: 24px; /* DS: heading.medium */
+  line-height: 28px;
   letter-spacing: -0.01em;
   text-wrap: balance;
 }
@@ -135,6 +135,13 @@
 /* 20px and two lines between senses, so the colours of two illustrations never touch */
 .ap-sense { border-bottom: var(--cs-border); }
 .ap-sense + .ap-sense { margin-top: 20px; }
+
+/* Desktop: every sense as tall as the tallest one (decisión de Ema, 2026-12-01), so a
+   one-line tagline does not make a shorter row. The rows share the height in a grid. */
+@media screen and (min-width: 992px) {
+  .ap-senses .cs-dlist { display: grid; grid-auto-rows: 1fr; row-gap: 20px; }
+  .ap-senses .ap-sense + .ap-sense { margin-top: 0; }
+}
 
 /* The text after the illustration, on its own cell */
 .ap-sense .cs-ditem-text { border-left: var(--cs-border); }
@@ -186,7 +193,7 @@
   background: none;
   color: var(--text--base);
   cursor: pointer;
-  transition: background-color 0.2s var(--cs-ease), color 0.2s var(--cs-ease), opacity 0.2s var(--cs-ease);
+  transition: background-color var(--motion-duration-fast) var(--motion-easing-standard), color var(--motion-duration-fast) var(--motion-easing-standard), opacity var(--motion-duration-fast) var(--motion-easing-standard);
 }
 
 .ap-rv-btn:first-child { border-left: var(--cs-border); }
@@ -245,7 +252,8 @@
   font-size: 72px;
   line-height: 0.6;
   height: 0.45em;
-  color: var(--color--brand--indigo);
+  /* DS: excepción decorativa del portfolio, color.indigo.600 (DESIGN.md 1.4) */
+  color: var(--color-indigo-600);
 }
 
 /* The reviews in the body type (Archivo regular); blockquote would take the DB Sharp axes of global.css */
@@ -256,8 +264,8 @@
   font-family: var(--cs-body-font);
   font-weight: 400;
   font-variation-settings: normal;
-  font-size: 16px;
-  line-height: 26px;
+  font-size: 16px; /* DS: body.medium */
+  line-height: 24px;
   text-wrap: pretty;
 }
 
@@ -303,7 +311,7 @@
   .ap-sense .cs-ditem-body { grid-template-columns: minmax(0, 1fr); }
   .ap-visual { height: 200px; border-top: var(--cs-border); }
   .ap-sense .cs-ditem-text { border-left: 0; border-top: var(--cs-border); }
-  .ap-tagline { font-size: 20px; }
+  .ap-tagline { font-size: 20px; line-height: 24px; } /* DS: heading.small */
 
   .ap-rv-head { grid-column: 1 / -1; padding-bottom: var(--cs-pad); }
   .ap-rv-nav { margin-bottom: 0; border-bottom: var(--cs-border); }
@@ -313,7 +321,7 @@
     border-right: var(--cs-border);
     border-bottom: var(--cs-border);
   }
-  .ap-rv-text p { font-size: 15px; line-height: 24px; }
+  .ap-rv-text p { font-size: 16px; line-height: 24px; }
 }
 
 /* The grid margins drop to 20px here (css/about.css) */

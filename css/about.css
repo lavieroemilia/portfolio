@@ -604,7 +604,7 @@
 .ab-mvisual { background-color: var(--bg); }
 
 /* The lid of Work, on hover or keyboard focus of the card */
-.ab-mvisual .work-hover .p { font-family: var(--cs-body-font); font-size: 14px; line-height: 20px; }
+.ab-mvisual .work-hover .p { font-family: var(--cs-body-font); font-size: 16px; line-height: 24px; } /* DS: body.medium */
 
 @media screen and (min-width: 992px) and (any-hover: hover) {
   .ab-mcard:hover .work-hover { transform: translateY(0); }
