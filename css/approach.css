@@ -21,7 +21,7 @@
 
 /* "Approach" is 4.53em wide (Figtree Semi Bold, -0.02em, measured): it fills half the grid,
    from 1/6 to 2/3. Keep in sync with js/cover-reveal.js */
-.ap-cover { --ab-title-size: calc((100cqw - 240px) / 2 / 4.26); }
+.ap-cover { --ab-title-size: calc((100cqw - 240px) / 2 / 4.31); }
 
 /* A square of one column, with a rounded shape in the middle. Under the
    lines, which are drawn over the fills */
@@ -280,7 +280,7 @@
 
 @media screen and (max-width: 991px) {
   /* The title on the whole width, as "About" on two columns. The squares take one column each */
-  .ap-cover { --ab-title-size: calc((100cqw - 120px) / 4.26); }
+  .ap-cover { --ab-title-size: calc((100cqw - 120px) / 4.31); }
   /* The middle line separates the squares of the top row and of the bottom row only: it never
      crosses the title (one line, drawn in the two rows) */
   .ap-cover .ab-cover-v.at-box {
@@ -318,7 +318,7 @@
 
 /* The grid margins drop to 20px here (css/about.css) */
 @media screen and (max-width: 767px) {
-  .ap-cover { --ab-title-size: calc((100cqw - 40px) / 4.26); }
+  .ap-cover { --ab-title-size: calc((100cqw - 40px) / 4.31); }
 }
 
 /* Phones: one card almost the whole width, a sliver of the next one on the right */

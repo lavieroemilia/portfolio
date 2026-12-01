@@ -60,7 +60,7 @@
   transition: none !important;
 }
 
-.nav-button-content h3 {
+.nav-button-content h3, .nav-button-content h1, .nav-button-content h2 {
   opacity: 0;
 }
 

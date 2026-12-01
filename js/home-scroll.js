@@ -41,6 +41,10 @@ const mobileTransformations = [
     [-0.25, 1.5], //  About     (original Color: first to arrive, above the block)
 ];
 
+// With prefers-reduced-motion the scroll does not drive a choreography: the home jumps
+// between its two screens (intro and menu) at the middle of the scroll, without movement.
+const reducedMotionHome = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 let transitionTimeout;
 let shouldSmoothlyTransitionToState3 = false;
 let scrollingFromState1 = true;
@@ -109,11 +113,15 @@ function introScrollHandler(animated = true) {
     clearTimeout(scrollTimeout);
     scrollTimeout = setTimeout(() => {
         if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 200) {
-            window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+            window.scrollTo({ top: document.body.scrollHeight, behavior: reducedMotionHome ? "auto" : "smooth" });
         }
     }, 250);
 
-    const scrollProgress = Math.min((window.scrollY || window.pageYOffset) / (document.body.offsetHeight - window.innerHeight), 1);
+    let scrollProgress = Math.min((window.scrollY || window.pageYOffset) / (document.body.offsetHeight - window.innerHeight), 1);
+    if (reducedMotionHome) {
+        scrollProgress = scrollProgress >= 0.5 ? 1 : 0;
+        animated = false;
+    }
     const easedScrollProgress = easeFunction(scrollProgress);
 
     const tilePeek = window.innerWidth <= 991 ? INTRO_TILE_PEEK.mobile : INTRO_TILE_PEEK.desktop;

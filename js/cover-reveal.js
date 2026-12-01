@@ -20,9 +20,9 @@
     // of the word in em (Figtree Semi Bold, -0.02em, measured) and the columns of the grid it fills
     // from the line at 1/6.
     const COVERS = {
-        tileabout: { em: 2.699, span: 2 },
-        tileapproach: { em: 4.26, span: 3 },
-        tilecontact: { em: 3.542, span: 3 }
+        tileabout: { em: 2.729, span: 2 },
+        tileapproach: { em: 4.31, span: 3 },
+        tilecontact: { em: 3.576, span: 3 }
     };
 
     // Where the capitals of the tile title start in its line box (line height 1.2), in em,
@@ -30,7 +30,7 @@
     // the top of its box, line height 0.7)
     const TILE_CAPS = 0.231;
 
-    const TILE_PADDING = 23;
+    const TILE_PADDING = 24;
 
     Object.keys(COVERS).forEach((id) => {
         const tile = document.getElementById(id);

@@ -296,7 +296,7 @@ a.work-card:focus-visible {
      edges of the screen */
   .work-aside .section-title {
     --section-title-line-end: 100vw;
-    font-size: calc(100cqw / 3.542);
+    font-size: calc(100cqw / 3.576);
   }
 
   /* Natural reading on small screens: the title is not sticky */

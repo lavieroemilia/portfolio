@@ -33,7 +33,7 @@
      Titles reset font-variation-settings, or the h1-h4 axes of global.css ("wght" 520) win */
   --font-weight--title: 600;
   --font-weight--title-strong: var(--font-weight-semibold); /* DS: heading, 600 */
-  --font-weight--display: var(--font-display-weight); /* DS: display, 500 */
+  --font-weight--display: var(--font-display-weight); /* DS: display, 600 (DESIGN.md 1.2) */
   --font-weight--600: 600;
   --font-size--30: 30px;
   --line-height--36: 36px;
@@ -106,7 +106,7 @@
   }
 
   .tile-title {
-    font-size: var(--line-height--36);
+    font-size: var(--font-heading-xlarge-size); /* DS: heading.xlarge, 40/48 */
   }
 }
 
@@ -129,9 +129,21 @@
   color: var(--color--brand--on-green);
 }
 
+/* DS: acento púrpura sutil, fondo color.background.accent.purple.subtle (300) con
+   color.text.accent.purple (900). Antes, púrpura 400 con #690788: 4,25:1. Las variables
+   se redefinen dentro de la tarjeta para que el dibujo use la misma familia. */
 .tile.resume {
+  --color--brand--purple: var(--color-background-accent-purple-subtle);
+  --color--brand--on-purple: var(--color-text-accent-purple);
+  --color--violet: var(--color-purple-900);
   background-color: var(--color--brand--purple);
   color: var(--color--brand--on-purple);
+}
+
+/* Dibujo de Resume: cuadrado en púrpura 500 y figura en púrpura 900 (decisión de Ema,
+   2026-12-01: con el cuadrado en 900 se veía demasiado oscuro) */
+.tile.resume .resume-visual::before {
+  background-color: var(--color-purple-500);
 }
 
 /* Three tones of the pink range, like each tile: pink background, on-pink for the

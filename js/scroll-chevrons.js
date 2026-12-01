@@ -7,8 +7,16 @@ const scrollChevronPulseDelay = scrollChevronVisibleDelay + 500;
 const scrollChevronInterval = 2500;
 const scrollChevronOffset = 75;
 
+// With prefers-reduced-motion the chevrons appear at once and do not pulse (no loop).
+const reducedMotionChevrons = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 document.addEventListener("DOMContentLoaded", () => {
 		document.querySelector(".scroll-chevrons").style.display = "block";
+
+    if (reducedMotionChevrons) {
+        document.querySelector(".scroll-chevrons-container").classList.add("visible");
+        return;
+    }
 
     setTimeout(() => {
         document.querySelector(".scroll-chevrons-container").classList.add("visible");

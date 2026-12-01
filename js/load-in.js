@@ -12,6 +12,10 @@ const homeLogoPaths = document.querySelectorAll(".home-logo path");
 // Width of the .home-logo viewBox (Emilia's logo, framed as in the Figma 91px block)
 const HOME_LOGO_VIEWBOX_SIZE = 606.667;
 
+// With prefers-reduced-motion the intro skips its waits: the CSS of home.css makes every
+// transition instant, so the home opens directly on its first screen (DESIGN.md, Motion).
+const reducedMotionLoadIn = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 // STATES
 
 let alreadyAnimatedIn = false;
@@ -64,15 +68,15 @@ function animateInHome() {
 
     // Single intro screen. While the logo travels to the corner (1.25s), the white
     // block turns into the purple one and the tiles peek in (home-scroll.js).
-    setTimeout(revealIntroBox, 1250);
+    setTimeout(revealIntroBox, reducedMotionLoadIn ? 0 : 1250);
 
     setTimeout(() => {
         document.body.style.overflow = "";
-    }, 1800);
+    }, reducedMotionLoadIn ? 0 : 1800);
 
     setTimeout(() => {
         navContainerForLoadIn.classList.remove("animating-in");
-    }, 3000);
+    }, reducedMotionLoadIn ? 0 : 3000);
 }
 
 // INITIALIZATION

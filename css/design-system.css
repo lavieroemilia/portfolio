@@ -1,4 +1,4 @@
-/* Tokens del AI-Native Design System, DESIGN.md 1.2 (commit 7af025e).
+/* Tokens del AI-Native Design System, DESIGN.md 1.2 (display a 600, 2026-12-01).
    Copia de ai-native-design-system/css/variables.css. No se edita aquí: se vuelve a copiar
    cuando cambia el sistema. */
 :root {
@@ -225,7 +225,7 @@
 
   /* tokens/semantic/typography.json */
   --font-display-family: var(--font-family-figtree);
-  --font-display-weight: var(--font-weight-medium);
+  --font-display-weight: var(--font-weight-semibold);
   --font-display-size: 4rem;
   --font-display-line-height: 0.8125;
   --font-display-letter-spacing: -0.02em;

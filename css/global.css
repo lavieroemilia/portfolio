@@ -26,14 +26,14 @@
 
   :root {
     --button-size: 90px;
-    --nav-tile-gap: 10px;
-    --tile-transition: 0.35s cubic-bezier(.4,0,.2,1);
+    --nav-tile-gap: var(--space-100); /* DS: space.100 */
+    --tile-transition: var(--motion-duration-slow) var(--motion-easing-standard); /* DS: slow, standard */
   }
 
   @media screen and (max-width: 991px) {
     :root {
       --button-size: 64px;
-      --nav-tile-gap: 5px;
+      --nav-tile-gap: var(--space-050); /* DS: space.050 */
     }
   }
 

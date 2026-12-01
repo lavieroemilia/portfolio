@@ -16,7 +16,7 @@
   --grid-reveal-title-y: calc(clamp(40px, 8vh, 80px) - 0.25 * 60px);
   --grid-reveal-title-scale: calc(60 / 36);
   /* The tile padding, where the title starts */
-  --grid-reveal-tile-padding: 23px;
+  --grid-reveal-tile-padding: 24px;
 }
 
 /* --- 1. Leave ------------------------------------------------------------- */

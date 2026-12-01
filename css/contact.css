@@ -19,10 +19,10 @@
 
 /* --- Cover -------------------------------------------------------------------- */
 
-/* "Contact" is 3.542em wide (Figtree Semi Bold, -0.02em, measured): it fills half the grid, from
+/* "Contact" is 3.576em wide (Figtree Semi Bold, -0.02em, measured): it fills half the grid, from
    1/6 to 2/3, as "Approach". Keep in sync with js/cover-reveal.js */
 .ct-cover {
-  --ct-em: 3.542;
+  --ct-em: 3.576;
   --ab-title-size: calc((100cqw - 240px) / 2 / var(--ct-em));
   /* The width of one column of the grid, and the height of the email and LinkedIn boxes */
   --ct-cell: calc((100cqw - 240px) / 6);

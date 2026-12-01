@@ -72,10 +72,10 @@
 
 .ab-cover {
   --ab-cover-gap: 13svh;
-  /* "About" is 2.699em wide (Figtree Semi Bold, -0.02em, measured at this size): it fills two columns, from 1/6
+  /* "About" is 2.729em wide (Figtree Semi Bold, -0.02em, measured at this size): it fills two columns, from 1/6
      to 1/2, the size of "Approach" on its three. 240px are the rail and the margins of the grid; the cover is
      the container, from the left edge of the screen. Keep in sync with js/cover-reveal.js */
-  --ab-title-size: calc((100cqw - 240px) / 3 / 2.699);
+  --ab-title-size: calc((100cqw - 240px) / 3 / 2.729);
   container-type: inline-size;
   background-color: var(--surface--background-dark);
   color: #fff;
@@ -860,7 +860,7 @@
      The button goes inside the box */
   /* The rail is the bar at the bottom: the lines run to the left edge of the screen */
   .ab-cover-h { --ab-h-start: 100vw; }
-  .ab-cover { margin-left: 0; --ab-cover-gap: 40px; --ab-title-size: calc((100cqw - 120px) / 2.699); }
+  .ab-cover { margin-left: 0; --ab-cover-gap: 40px; --ab-title-size: calc((100cqw - 120px) / 2.729); }
   .ab-cover-grid {
     --ab-row-1: 62vw;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -939,7 +939,7 @@
 @media screen and (max-width: 767px) {
   .ab-cover-grid { margin-left: 20px; margin-right: 20px; }
   /* The title on the whole width between the 20px margins */
-  .ab-cover { --ab-title-size: calc((100cqw - 40px) / 2.699); }
+  .ab-cover { --ab-title-size: calc((100cqw - 40px) / 2.729); }
 }
 
 @media screen and (max-width: 479px) {
