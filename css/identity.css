@@ -8,17 +8,21 @@
 
 /* --- Figma variables (names kept: "color/brand/indigo" -> --color--brand--indigo) --- */
 :root {
-  --color--brand--indigo: #6b57ff;
-  --color--brand--blue: #a9d3ff;
-  --color--brand--on-blue: #1c2f54;
-  --color--brand--plum: #f5cce8;
-  --color--brand--pink: #ffb2e6;
-  --color--brand--on-pink: #78212e;
-  --color--brand--green: #ade25d;
-  --color--brand--on-green: #3a5743;
-  --color--brand--purple: #e07bff;
-  --color--brand--on-purple: #690788;
-  --color--accent--azalea: #ad5297;
+  /* DS: acentos editoriales. Fondo color.background.accent.<familia>.subtle (300) con
+     color.text.accent.<familia> (900), siempre de la misma familia (DESIGN.md 1.2).
+     Antes: rosa y verde con texto 800, púrpura 400 con #690788 y ciruela 200. */
+  --color--brand--indigo: var(--color-background-action-primary-default);
+  --color--brand--blue: var(--color-background-accent-blue-subtle);
+  --color--brand--on-blue: var(--color-text-accent-blue);
+  --color--brand--plum: var(--color-background-accent-plum-subtle);
+  --color--brand--on-plum: var(--color-text-accent-plum);
+  --color--brand--pink: var(--color-background-accent-pink-subtle);
+  --color--brand--on-pink: var(--color-text-accent-pink);
+  --color--brand--green: var(--color-background-accent-green-subtle);
+  --color--brand--on-green: var(--color-text-accent-green);
+  --color--brand--purple: var(--color-background-accent-purple-subtle);
+  --color--brand--on-purple: var(--color-text-accent-purple);
+  --color--accent--azalea: var(--color-plum-600); /* formas decorativas, no texto */
   --color--black-white--white: #ffffff;
   --surface--background-light: #ffffff;
   --text--text-dark: #ffffff;
@@ -133,8 +137,6 @@
    color.text.accent.purple (900). Antes, púrpura 400 con #690788: 4,25:1. Las variables
    se redefinen dentro de la tarjeta para que el dibujo use la misma familia. */
 .tile.resume {
-  --color--brand--purple: var(--color-background-accent-purple-subtle);
-  --color--brand--on-purple: var(--color-text-accent-purple);
   --color--violet: var(--color-purple-900);
   background-color: var(--color--brand--purple);
   color: var(--color--brand--on-purple);

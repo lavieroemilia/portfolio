@@ -33,7 +33,7 @@
   --cs-row: 96px;
   /* Space between the cover and the top of the title */
   --cs-head-top: 80px;
-  --cs-pad: 28px;
+  --cs-pad: var(--space-400); /* DS: space.400, 32 px */
   --cs-gap: var(--body-gutter);
   --cs-sticky-top: 48px;
   --cs-ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -78,15 +78,15 @@
 
 .cs-h1 { font-size: 60px; }
 .cs-h2 { font-size: 40px; }
-.cs-dec-title { font-size: 30px; }
+.cs-dec-title { font-size: 32px; line-height: 40px; } /* DS: heading.large */
 .cs-box-title,
 .cs-learn-title { font-size: 24px; }
-.cs-cell-title { font-size: 22px; }
+.cs-cell-title { font-size: 24px; line-height: 28px; } /* DS: heading.medium */
 
 .cs-text {
   margin: 0;
   font-size: 16px;
-  line-height: 26px;
+  line-height: 24px; /* DS: body.medium */
   text-wrap: pretty;
 }
 
@@ -95,7 +95,7 @@
 .cs-learn-n,
 .cs-step-id {
   margin: 0;
-  font-size: 13px;
+  font-size: 14px; /* DS: label.medium */
   line-height: 20px;
   font-weight: 500;
   color: var(--text--text-subtle-light);
@@ -103,7 +103,7 @@
 
 /* Short highlights: a colour block in the flow of the text, used sparingly */
 .cs-page mark {
-  padding: 1px 5px;
+  padding: 2px 4px; /* DS: space.025 y space.050 */
   background-color: var(--color--brand--green);
   color: var(--text--text-light);
   -webkit-box-decoration-break: clone;
@@ -247,7 +247,7 @@
 }
 
 .cs-facts dt {
-  font-size: 13px;
+  font-size: 14px; /* DS: label.medium o body.small */
   line-height: 20px;
   font-weight: 500;
   color: var(--text--text-subtle-light);
@@ -319,7 +319,7 @@
 .cs-desc {
   max-width: 34ch;
   margin: 8px 0 0;
-  font-size: 15px;
+  font-size: 16px; /* DS: body.medium */
   line-height: 24px;
   color: var(--text--text-subtle-light);
   text-wrap: pretty;
@@ -579,7 +579,7 @@
 
 .cs-footer-label {
   margin: 0 0 16px;
-  font-size: 13px;
+  font-size: 14px; /* DS: label.medium */
   line-height: 20px;
   font-weight: 500;
   color: var(--text--text-subtle-dark);
@@ -588,16 +588,16 @@
 .cs-footer-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   padding: 0;
   border: 0;
   background: none;
   color: #fff;
-  font: 400 15px/24px var(--cs-body-font);
+  font: 400 16px/24px var(--cs-body-font); /* DS: body.medium */
   text-align: left;
   text-decoration: none;
   cursor: pointer;
-  transition: color 0.35s var(--cs-ease);
+  transition: color var(--motion-duration-fast) var(--motion-easing-standard);
 }
 
 .cs-footer-icon {
@@ -610,7 +610,7 @@
   stroke-linecap: round;
   stroke-linejoin: round;
   color: var(--text--text-subtle-dark);
-  transition: color 0.35s var(--cs-ease);
+  transition: color var(--motion-duration-fast) var(--motion-easing-standard);
 }
 
 .cs-footer-icon.is-fill {
@@ -637,13 +637,13 @@
   gap: 8px;
   height: 28px;
   min-width: 28px;
-  padding: 0 6px;
+  padding: 0 8px;
   border: 1px solid var(--color--accent--line);
   background: none;
   color: var(--text--text-subtle-dark);
-  font: 500 13px/20px var(--cs-body-font);
+  font: 500 14px/20px var(--cs-body-font); /* DS: label.medium */
   cursor: pointer;
-  transition: color 0.35s var(--cs-ease), border-color 0.35s var(--cs-ease);
+  transition: color var(--motion-duration-fast) var(--motion-easing-standard), border-color var(--motion-duration-fast) var(--motion-easing-standard);
 }
 
 .cs-footer-copy .copy-label:empty { display: none; }
@@ -684,7 +684,7 @@
   gap: 8px 24px;
   padding: 24px var(--cs-pad) 0;
   border-top: 1px solid var(--color--accent--line);
-  font-size: 13px;
+  font-size: 14px; /* DS: label.medium o body.small */
   line-height: 20px;
   font-weight: 500;
   color: var(--text--text-subtle-dark);
@@ -755,14 +755,14 @@
 /* --- Responsive (site breakpoints) --------------------------------------------- */
 
 @media screen and (max-width: 1199px) {
-  .cs-page { --cs-pad: 20px; }
+  .cs-page { --cs-pad: var(--space-300); } /* DS: 24 px */
   .cs-h1 { font-size: 48px; }
 }
 
 @media screen and (max-width: 991px) {
   .cs-page {
     --cs-block: 64px;
-    --cs-pad: 18px;
+    --cs-pad: var(--space-200); /* DS: 16 px */
   }
 
   /* The cover keeps its proportion on narrow screens */
@@ -892,7 +892,7 @@
 @media screen and (max-width: 479px) {
   .cs-metric { padding: var(--cs-pad); }
   .cs-metric b { font-size: 32px; }
-  .cs-metric p { font-size: 13px; line-height: 20px; }
+  .cs-metric p { font-size: 14px; /* DS: label.medium o body.small */ line-height: 20px; }
   .cs-learn { grid-template-columns: 1fr; row-gap: 4px; }
 }
 
@@ -998,7 +998,7 @@
 .cs-ditem-result .cs-label {
   display: inline-block;
   margin-bottom: 8px;
-  padding: 1px 5px;
+  padding: 2px 4px; /* DS: space.025 y space.050 */
   background-color: var(--color--brand--green);
   color: var(--text--text-light);
 }
@@ -1080,7 +1080,7 @@
 .cs-car-caption {
   contain: inline-size;
   margin: 16px 0 0;
-  font-size: 13px;
+  font-size: 14px; /* DS: label.medium o body.small */
   line-height: 20px;
   color: var(--text--text-subtle-light);
   text-wrap: pretty;
@@ -1128,7 +1128,7 @@
 .cs-car-count {
   margin-left: auto;
   padding: 0 var(--cs-pad);
-  font-size: 13px;
+  font-size: 14px; /* DS: label.medium o body.small */
   line-height: 20px;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
@@ -1370,7 +1370,7 @@
 }
 
 .cs-table th {
-  font-size: 13px;
+  font-size: 14px; /* DS: label.medium o body.small */
   line-height: 20px;
   font-weight: 500;
   color: var(--text--text-subtle-light);
