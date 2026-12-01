@@ -130,7 +130,7 @@
   justify-self: center;
   margin-top: 36px;
   font-family: var(--cs-title-font);
-  font-weight: 700;
+  font-weight: 600; /* DS: negrita, 600 */
   font-size: 120px;
   line-height: 0.8;
 }
@@ -203,7 +203,7 @@
 
 .ab-quote-mark {
   font-family: var(--cs-title-font);
-  font-weight: 700;
+  font-weight: 600; /* DS: negrita, 600 */
   font-size: 32px;
   line-height: 0.6;
 }
@@ -227,7 +227,7 @@
   gap: 8px;
   padding: 9px 14px 8px 12px;
   border: 0;
-  border-radius: 10px;
+  border-radius: var(--radius-none);
   background-color: #fff;
   color: var(--text--text-light);
   font: 500 15px/20px var(--cs-body-font);
@@ -236,7 +236,7 @@
   transition: transform 0.3s var(--cs-ease);
 }
 .ab-suggest-btn:hover { transform: translateY(-2px); }
-.ab-suggest-btn:focus-visible { outline: 2px solid var(--color--brand--blue); outline-offset: 3px; }
+.ab-suggest-btn:focus-visible { outline: 2px solid var(--color-border-focused); outline-offset: 2px; }
 /* The change icon turns half a circle on hover */
 .ab-suggest-btn svg {
   width: 16px;
@@ -277,7 +277,7 @@
 .ab-cover-title {
   margin: 0;
   font-family: var(--font-family--title);
-  font-weight: var(--font-weight--title-strong);
+  font-weight: var(--font-weight--display);
   font-variation-settings: normal;
   font-size: var(--ab-title-size);
   line-height: 0.7;
@@ -467,29 +467,36 @@
   flex: 1;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 12px;
   height: 64px;
   padding: 0 var(--cs-pad);
-  background-color: var(--color--brand--indigo);
-  color: #fff;
+  /* DS: acción principal, texto inverso, sin icono */
+  background-color: var(--color-background-action-primary-default);
+  color: var(--color-text-inverse);
   font-size: 16px;
   font-weight: 500;
   white-space: nowrap;
   text-decoration: none;
-  transition: background-color 0.35s var(--cs-ease);
+  transition: background-color 0.1s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.ab-button:hover {
-  background-color: var(--color--brand--on-purple);
+@media (any-hover: hover) {
+  .ab-button:hover {
+    background-color: var(--color-background-action-primary-hover);
+  }
+}
+
+.ab-button:active {
+  background-color: var(--color-background-action-primary-active);
 }
 
 .ab-button:focus-visible,
 .ab-link:focus-visible,
 .ab-mcard:focus-visible,
 .ab-p a:focus-visible {
-  outline: 2px solid var(--color--brand--indigo);
-  outline-offset: 4px;
+  outline: 2px solid var(--color-border-focused);
+  outline-offset: 2px;
 }
 
 /* --- 3. Stories ----------------------------------------------------------------- */
@@ -640,7 +647,7 @@
   border: 1.5px solid currentColor;
   border-radius: 50%;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 600; /* DS: negrita, 600 */
   line-height: 1;
   color: var(--text--text-subtle-light);
 }

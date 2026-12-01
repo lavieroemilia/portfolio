@@ -23,7 +23,7 @@
   --surface--background-light: #ffffff;
   --text--text-dark: #ffffff;
 
-  --font-family--font-1: "Inter", Arial, sans-serif;
+  --font-family--font-1: var(--font-family-archivo); /* DS: Archivo, body y label */
   /* Every title of the site (tiles, heros, case studies, footer). Figtree: capitals 0.70em tall,
      ascender 0.95em and descender 0.25em, so a 1.2 line box puts the capitals 0.25em below its top */
   --font-family--title: "Figtree", Arial, sans-serif;
@@ -32,7 +32,8 @@
      weight the hero titles had (validated): the tile title keeps it when it grows into the hero.
      Titles reset font-variation-settings, or the h1-h4 axes of global.css ("wght" 520) win */
   --font-weight--title: 600;
-  --font-weight--title-strong: 520;
+  --font-weight--title-strong: var(--font-weight-semibold); /* DS: heading, 600 */
+  --font-weight--display: var(--font-display-weight); /* DS: display, 500 */
   --font-weight--600: 600;
   --font-size--30: 30px;
   --line-height--36: 36px;
@@ -201,4 +202,23 @@
 }
 .scroll-chevron.activated {
   color: var(--white);
+}
+
+/* DS: la negrita dentro del texto usa 600 */
+b, strong { font-weight: var(--font-weight-semibold); }
+
+/* DS: el botón del menú es una acción principal (color.background.action.primary).
+   Se cambia --accent--tab porque en las páginas interiores el fondo es un degradado
+   cónico (relleno del overscroll, interior-nav.css) que lee esa variable. */
+.tile-menu-tile.nav-button:not(.nav-button-gridline) {
+  --accent--tab: var(--color-background-action-primary-default);
+  background-color: var(--accent--tab);
+}
+@media (any-hover: hover) {
+  .nav-container:not(.outro) .tile-menu-tile.nav-button:not(.nav-button-gridline):hover {
+    --accent--tab: var(--color-background-action-primary-hover);
+  }
+}
+.nav-container:not(.outro) .tile-menu-tile.nav-button:not(.nav-button-gridline):active {
+  --accent--tab: var(--color-background-action-primary-active);
 }

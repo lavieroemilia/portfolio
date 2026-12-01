@@ -65,22 +65,22 @@
   }
 
   h1, .h1 {
-    font-variation-settings: "wght" 520, "wdth" 106, "ital" 0;
+    font-variation-settings: "wght" 600, "wdth" 106, "ital" 0; /* DS: heading, 600 */
     font-size: 60px;
   }
 
   h2, .h2 {
-    font-variation-settings: "wght" 520, "wdth" 106, "ital" 0;
+    font-variation-settings: "wght" 600, "wdth" 106, "ital" 0; /* DS: heading, 600 */
     font-size: 40px;
   }
 
   h3, .h3 {
-    font-variation-settings: "wght" 520, "wdth" 106, "ital" 0;
+    font-variation-settings: "wght" 600, "wdth" 106, "ital" 0; /* DS: heading, 600 */
     font-size: 30px;
   }
 
   h4, .h4 {
-    font-variation-settings: "wght" 520, "wdth" 106, "ital" 0;
+    font-variation-settings: "wght" 600, "wdth" 106, "ital" 0; /* DS: heading, 600 */
     font-size: 24px;
   }
 
@@ -90,7 +90,7 @@
     border: 0;
     outline: 0;
     font-size: 100%;
-    font-variation-settings: "wght" 520, "wdth" 106, "ital" 0;
+    font-variation-settings: "wght" 600, "wdth" 106, "ital" 0; /* DS: heading, 600 */
     vertical-align: baseline;
     background: transparent;
     quotes: none;

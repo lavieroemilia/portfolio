@@ -129,8 +129,8 @@ a.work-card {
 }
 
 a.work-card:focus-visible {
-  outline: 2px solid var(--accent--tab);
-  outline-offset: 4px;
+  outline: 2px solid var(--color-border-focused);
+  outline-offset: 2px;
 }
 
 .work-media {

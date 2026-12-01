@@ -52,7 +52,7 @@
   left: -100vw;
   right: calc(var(--section-title-line-end) * -1);
   height: 1px;
-  background-color: var(--color--accent--line);
+  background-color: var(--color-border-grid); /* DS: color.border.grid */
   transform-origin: left center;
   pointer-events: none;
 }
@@ -70,7 +70,7 @@
 .line-h,
 .line-v {
   position: absolute;
-  background-color: var(--color--accent--line);
+  background-color: var(--color-border-grid); /* DS: color.border.grid */
   pointer-events: none;
 }
 

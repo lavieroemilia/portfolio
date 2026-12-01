@@ -202,7 +202,7 @@
 }
 
 .ap-rv-btn:hover { background-color: var(--text--base); color: #fff; }
-.ap-rv-btn:focus-visible { outline: 2px solid var(--color--brand--indigo); outline-offset: -2px; }
+.ap-rv-btn:focus-visible { outline: 2px solid var(--color-border-focused); outline-offset: -2px; }
 .ap-rv-btn[aria-disabled="true"] { opacity: 0.3; cursor: default; }
 .ap-rv-btn[aria-disabled="true"]:hover { background: none; color: var(--text--base); }
 
@@ -227,7 +227,7 @@
 }
 
 .ap-rv-track::-webkit-scrollbar { display: none; }
-.ap-rv-track:focus-visible { outline: 2px solid var(--color--brand--indigo); outline-offset: -2px; }
+.ap-rv-track:focus-visible { outline: 2px solid var(--color-border-focused); outline-offset: -2px; }
 
 .ap-rv-card {
   display: flex;
@@ -241,7 +241,7 @@
 
 .ap-rv-mark {
   font-family: var(--cs-title-font);
-  font-weight: 700;
+  font-weight: 600; /* DS: negrita, 600 */
   font-size: 72px;
   line-height: 0.6;
   height: 0.45em;

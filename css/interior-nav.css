@@ -40,12 +40,14 @@
 }
 
 .nav-brand:focus-visible {
-  outline: 2px solid var(--accent--tab);
-  outline-offset: 4px;
+  outline: 2px solid var(--color-border-focused);
+  outline-offset: 2px;
 }
 
 @media screen and (max-width: 991px) {
-  .nav-page-title { writing-mode: initial; text-orientation: initial; inset: auto 16px 13px auto; transform: none; }
+  /* The bar below is always white: no blend needed. mix-blend-mode renders the text white
+     and inverts it, which makes it look heavier than "Emilia Laviero" at the same weight. */
+  .nav-page-title { writing-mode: initial; text-orientation: initial; inset: auto 16px 13px auto; transform: none; mix-blend-mode: normal; color: var(--color-text-primary); }
   .nav-brand { writing-mode: initial; text-orientation: initial; bottom: 13px; left: 16px; transform: none; }
   .nav-border-line { width: 100vw; height: 1px; top: auto; bottom: 47px; left: 0; }
   .nav-scroll-indicator { width: 100vw; height: 3px; top: auto; bottom: 0; left: 0; }
@@ -176,12 +178,8 @@
   transform: scale(calc(2 / 3));
 }
 
-@media (min-width: 992px) {
-  .nav-container:not(.outro) .nav-button:hover .nav-button-highlight {
-    opacity: 0.12;
-    visibility: visible;
-  }
-}
+/* The menu button is a primary action: its hover and active states come from
+   color.background.action.primary (identity.css), not from a white highlight */
 
 @media (max-width: 991px) {
   .nav-container.warp.open .nav-button {

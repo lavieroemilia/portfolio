@@ -21,7 +21,7 @@ h3 { margin-top: 20px; font-size: 24px; line-height: 30px; }
 
 /* --- Design tokens --- */
 :root {
-  --text--text-light: #1e1919;
+  --text--text-light: var(--color-text-primary); /* DS: color.text.primary */
   --color--identity--yellow: #fad24b;
   --color--identity--on-yellow: #684505;
   --color--identity--on-blue: #283750;
@@ -40,10 +40,10 @@ h3 { margin-top: 20px; font-size: 24px; line-height: 30px; }
   --color--identity--on-green: #175641;
   --surface--background-dark: #1e1919;
   --white: white;
-  --color--accent--line-solid: #5f9dff;
-  --text--text-subtle-light: #736c64;
+  --color--accent--line-solid: var(--color-border-grid-bold); /* DS: color.border.grid.bold */
+  --text--text-subtle-light: var(--color-text-secondary); /* DS: color.text.secondary */
   --text--text-subtle-dark: #bbb5ae;
-  --color--accent--line: #5f9dff66;
+  --color--accent--line: var(--color-border-grid-inverse); /* DS: color.border.grid.inverse */
   --color--accent--gold: #9b6400;
   --color--accent--vivid-vargas: #fad24b;
   --color--accent--canopy: #0f503c;
@@ -52,7 +52,7 @@ h3 { margin-top: 20px; font-size: 24px; line-height: 30px; }
   --text--text-dark: white;
   --color--accent--zen: #14c8eb;
   --color--accent--ocean: #007891;
-  --text--base: #1a1918;
+  --text--base: var(--color-text-primary); /* DS: color.text.primary */
   --color--accent--orchid: #c8aff0;
   --color--accent--plum: #78286e;
   --color--accent--pink: #ffafa5;
@@ -64,7 +64,7 @@ h3 { margin-top: 20px; font-size: 24px; line-height: 30px; }
   --color--accent--sunset: #fa551e;
   --black: black;
   --surface--background-light: white;
-  --annotation--annotation: #5f9dff;
+  --annotation--annotation: var(--color-border-grid-bold); /* DS: color.border.grid.bold */
   --surface--overlay-subtle: #f7f6f5;
   --color--accent--crimson: #9b0032;
   --annotation--hairline: #c5dbff;
@@ -76,7 +76,7 @@ h3 { margin-top: 20px; font-size: 24px; line-height: 30px; }
 }
 
 
-body { color: var(--text--text-light); font-family: "Inter", Arial, sans-serif; font-size: 14px; line-height: 20px; }
+body { color: var(--text--text-light); font-family: var(--font-family-archivo); font-size: 14px; line-height: 20px; }
 .home { height: 300vh; }
 
 /* --- Nav: tiles, gridlines, menu button --- */
@@ -123,10 +123,10 @@ body { color: var(--text--text-light); font-family: "Inter", Arial, sans-serif; 
 .nav-button-title.nav-button-title-1 { opacity: 0; font-size: 36px; }
 .nav-button-title.nav-button-title-2 { opacity: 0; font-size: 29px; }
 .tile-title { transform-origin: 0%; letter-spacing: -.02em; font-family: "Figtree", Arial, sans-serif; font-size: min(2.75vw - 6px, 1.375vw + 15px); font-weight: 500; line-height: .8em; position: relative; top: 0; left: 0; transform: translate(0); }
-.tile-menu-tile { color: var(--text--text-light); border-radius: 6px; justify-content: flex-start; align-items: flex-start; width: 100%; height: 100%; padding: 23px; text-decoration: none; transition: border-color .4s cubic-bezier(.4, 0, .2, 1), background-color .4s cubic-bezier(.4, 0, .2, 1); display: flex; overflow: hidden; }
+.tile-menu-tile { color: var(--text--text-light); border-radius: var(--radius-medium); justify-content: flex-start; align-items: flex-start; width: 100%; height: 100%; padding: 23px; text-decoration: none; transition: border-color .4s cubic-bezier(.4, 0, .2, 1), background-color .4s cubic-bezier(.4, 0, .2, 1); display: flex; overflow: hidden; }
 .tile-menu-tile.nav-button { z-index: 2; background-color: var(--accent--tab); color: var(--white); text-align: left; cursor: pointer; border-radius: 0; flex: none; justify-content: flex-start; align-items: flex-end; padding: 0; display: block; position: relative; }
 .tile-menu-tile.nav-button:hover { border-color: #0000; }
-.tile-menu-tile.nav-button:focus-visible, .tile-menu-tile.nav-button[data-wf-focus-visible] { outline-offset: 4px; outline-color: var(--accent--tab); }
+.tile-menu-tile.nav-button:focus-visible, .tile-menu-tile.nav-button[data-wf-focus-visible] { outline-offset: 2px; outline-color: var(--color-border-focused); }
 .tile-menu-tile.nav-button.nav-button-gridline { background-color: #0000; overflow: visible; }
 .voice-tone-visual-container { flex: 1; max-height: min(70%, 25vh); position: relative; }
 .color-visual-container { flex-flow: column; flex: 1; justify-content: flex-end; align-items: stretch; position: relative; }

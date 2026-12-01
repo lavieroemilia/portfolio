@@ -130,7 +130,7 @@
   .ct-in:hover .ct-in-arrow { transform: translate(3px, -3px); }
 }
 
-.ct-in:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.ct-in:focus-visible { outline: 2px solid var(--color-border-focused-inverse); outline-offset: 2px; }
 
 /* A cursor with its name tag under the title, as a collaborator in a shared file */
 .ct-cursor {
@@ -155,7 +155,7 @@
 .ct-cursor span {
   margin-top: 12px;
   padding: 4px 10px 5px;
-  border-radius: 6px;
+  border-radius: var(--radius-small);
   background-color: var(--color--brand--indigo);
   color: #fff;
   font: 500 13px/18px var(--cs-body-font);
